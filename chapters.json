@@ -1,0 +1,162 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Start"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "01 · Defining an expert system",
+    "part": "I · Expert systems basics"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "02 · When knowledge automation pays",
+    "part": "I · Expert systems basics"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "03 · Separating control from knowledge",
+    "part": "I · Expert systems basics"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "04 · Contrasting rule-driven and procedural designs",
+    "part": "I · Expert systems basics"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "05 · Recognizing useful task shapes",
+    "part": "I · Expert systems basics"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "06 · Learning from an early prospecting adviser",
+    "part": "I · Expert systems basics"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "07 · Three models for representing expertise",
+    "part": "II · Tools"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "08 · Choosing a tool layer",
+    "part": "II · Tools"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "09 · How expert-system tools mature",
+    "part": "II · Tools"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10 · Four historical knowledge-engineering languages",
+    "part": "II · Tools"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11 · Deciding whether a domain fits",
+    "part": "III · Building a system"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12 · Building and validating a rule-based system",
+    "part": "III · Building a system"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13 · Evaluating a development tool",
+    "part": "III · Building a system"
+  },
+  {
+    "file": "docs/14.md",
+    "title": "14 · Eliciting and checking specialist knowledge",
+    "part": "III · Building a system"
+  },
+  {
+    "file": "docs/15.md",
+    "title": "15 · A complete small rule-system example",
+    "part": "III · Building a system"
+  },
+  {
+    "file": "docs/16.md",
+    "title": "16 · Why expert-system projects stall",
+    "part": "IV · Development challenges"
+  },
+  {
+    "file": "docs/17.md",
+    "title": "17 · Planning traps",
+    "part": "IV · Development challenges"
+  },
+  {
+    "file": "docs/18.md",
+    "title": "18 · Working with specialists",
+    "part": "IV · Development challenges"
+  },
+  {
+    "file": "docs/19.md",
+    "title": "19 · Construction and evaluation traps",
+    "part": "IV · Development challenges"
+  },
+  {
+    "file": "docs/20.md",
+    "title": "20 · Where development happens",
+    "part": "V · Marketplace"
+  },
+  {
+    "file": "docs/21.md",
+    "title": "21 · From demonstrations to production",
+    "part": "V · Marketplace"
+  },
+  {
+    "file": "docs/22.md",
+    "title": "22 · Future directions in the 1986 account",
+    "part": "V · Marketplace"
+  },
+  {
+    "file": "docs/23.md",
+    "title": "23 · Finding and evaluating the literature",
+    "part": "V · Marketplace"
+  },
+  {
+    "file": "docs/24.md",
+    "title": "24 · Finding an expert system",
+    "part": "VI · Historical systems and tools"
+  },
+  {
+    "file": "docs/25.md",
+    "title": "25 · Survey of applications",
+    "part": "VI · Historical systems and tools"
+  },
+  {
+    "file": "docs/26.md",
+    "title": "26 · Following the application literature",
+    "part": "VI · Historical systems and tools"
+  },
+  {
+    "file": "docs/27.md",
+    "title": "27 · Finding tools by representation",
+    "part": "VI · Historical systems and tools"
+  },
+  {
+    "file": "docs/28.md",
+    "title": "28 · A field guide to tool families",
+    "part": "VI · Historical systems and tools"
+  },
+  {
+    "file": "docs/29.md",
+    "title": "29 · Evaluating sources about tool builders",
+    "part": "VI · Historical systems and tools"
+  },
+  {
+    "file": "docs/30.md",
+    "title": "30 · Reading the commercial landscape",
+    "part": "VI · Historical systems and tools"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "Edition and sources",
+    "part": "Sources"
+  }
+]
